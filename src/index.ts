@@ -17,4 +17,4 @@ console.log(analyser.analyse(server2));
 
 // Report
 const reportGenerator = new ReportGenerator();
-console.log(reportGenerator.toHtml(serverManager.getAll()));
+console.log(reportGenerator.toConsole(serverManager.getAll()));

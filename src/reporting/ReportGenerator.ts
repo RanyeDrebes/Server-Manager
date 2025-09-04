@@ -22,4 +22,10 @@ export class ReportGenerator {
   toDashboard(servers: Server[]): void {
     console.log("Dashboard updated with server statuses.");
   }
+
+  toConsole(servers: Server[]): void {
+    servers.forEach(s => {
+      console.log(`Server: ${s.hostname}, Status: ${s.status}`);
+    });
+  }
 }
